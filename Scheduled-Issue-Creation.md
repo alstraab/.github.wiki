@@ -1,4 +1,7 @@
-# GH Token
+## URL
+https://docs.github.com/en/actions/managing-issues-and-pull-requests/scheduling-issue-creation
+
+## GH Token
 
 For the GitHub action to be able to run, it needs an access token. Inside the workflow it's referenced as `GH_TOKEN: ${{ secrets.GH_TOKEN }}`.
 
