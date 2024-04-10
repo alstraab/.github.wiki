@@ -14,4 +14,4 @@ If you need to create a new one, these are the steps:
 2. Add the PAT to Your Repository Secrets:
     - Navigate to the `.github` repository.
     - Go to **Settings > Secrets and variables > Actions**.
-    - If there's a `GH_TOKEN` present, click on the Edit button to update its value. Otherwise, you have to click on **New repository secret** and create the **GH_TOKEN**.
+    - If there's a `GH_TOKEN` present, click on the Edit button to update its value. Otherwise, you have to click on **New repository secret** and create the `GH_TOKEN`.
