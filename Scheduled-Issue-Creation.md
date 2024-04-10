@@ -7,6 +7,9 @@ If you need to create a new one, these are the steps:
 1. Create a Personal Access Token
    - Go to your GitHub profile settings.
    - Navigate to **Developer settings > Personal access tokens > Generate new token**.
-   - Give your token a descriptive name, select an expiration period, and then select the scopes or permissions you want to grant this token. For accessing a private repository, you'll need to select at least the `repo` scope, which grants full control of private repositories.
+   - Give your token a descriptive name (e.g. "GitHub Action Issue Creation", select no expiration date, and then select the `repo` scope only.
    - Click **Generate token** at the bottom of the page.
    - **Important:** Make sure to copy your new personal access token now. You won’t be able to see it again!
+
+2. Add the PAT to Your Repository Secrets:
+
