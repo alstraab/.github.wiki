@@ -1,6 +1,7 @@
 If you're a Mac user, you might sometimes get DNS issues where you can't connect to databases and whatnot over VPN.
 
 An example where DNS is not working correctly while trying to start the backend:
+
 `2024-05-06T07:05:18.4058200Z Unable to write log event to the database due to following error: Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 35 - An internal exception was caught)`
 
 ## How to fix this
